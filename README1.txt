@@ -1,1 +1,1 @@
-Remote edition 1
+Remote edition 2
